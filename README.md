@@ -1,16 +1,14 @@
 # Calculator
 
-A modern, lightweight, and responsive web calculator built with **HTML, CSS, and vanilla JavaScript**.
-
-The project features a glassmorphism-inspired interface, smooth background transitions, responsive layouts, and a simple calculator interface designed to work across desktop, tablet, and mobile devices.
-
-## Live Demo
-
 <p align="center">
   <a href="https://mainsoheil.github.io/calculator/">
     <img src="https://img.shields.io/badge/Live%20Demo-Calculator-111111?style=for-the-badge" alt="Live Demo">
   </a>
 </p>
+
+A modern, lightweight, and responsive web calculator built with **HTML, CSS, and vanilla JavaScript**.
+
+The project features a glassmorphism-inspired interface, smooth background transitions, responsive layouts, and a simple calculator interface designed to work across desktop, tablet, and mobile devices.
 
 ## Preview
 
