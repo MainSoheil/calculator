@@ -21,7 +21,7 @@ const changeBG = () => {
     ), 1500);
 };
 changeBG();
-setInterval(changeBG, 5000);
+setInterval(changeBG, 30000);
 
 const expressionInput = document.getElementById('expression');
 const resultInput = document.getElementById('result');
